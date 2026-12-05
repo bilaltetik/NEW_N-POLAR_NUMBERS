@@ -1,3 +1,4 @@
+*This document was written by AI*
 # n-Polar Numbers: Bilal's Interpretation
 
 Why are there only two directions? Why not three? This project explores whether a one-dimensional number system with n directions (poles) can be consistent. Instead of the sign ±, it uses poles $W_0, \dots, W_{n-1}$; for $n=2$ it recovers the classical integers.
@@ -36,4 +37,4 @@ Code: Apache 2.0 (see `LICENSE`).
 
 ## Citation
 
-Bilal Tetik, n-polar numbers, 2026. (A DOI will be added here once there is a Zenodo or arXiv record.)
+Bilal Tetik
