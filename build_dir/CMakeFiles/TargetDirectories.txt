@@ -1,0 +1,3 @@
+C:/Users/bilal/OneDrive/Desktop/Projeler/Kodnt/npolar/NEW_N-POLAR_NUMBERS/build_dir/CMakeFiles/app.dir
+C:/Users/bilal/OneDrive/Desktop/Projeler/Kodnt/npolar/NEW_N-POLAR_NUMBERS/build_dir/CMakeFiles/edit_cache.dir
+C:/Users/bilal/OneDrive/Desktop/Projeler/Kodnt/npolar/NEW_N-POLAR_NUMBERS/build_dir/CMakeFiles/rebuild_cache.dir
