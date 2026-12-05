@@ -19,16 +19,14 @@ $$[(a, b)] \cdot [(c, d)] = [(ac + bd, ad + bc)]$$
 
 ---
 
-# $\mathbb{P}_n$ Tam Sayıları
+# $\mathbb{P}_n$ Tam Sayıları 
+## $\mathbb{P}_n[\mathbb{Z}]$ 
+
+
 *Toplamada çok kutuplu sayıların Bilal yorumu*
 
 $\mathbb{P}_n$, $\mathbb{N}^n$ üzerinde tanımlanan denklik sınıflarının kümesidir. Her $(a_0, a_1, \dots, a_{n-1}), (b_0, b_1, \dots, b_{n-1}) \in \mathbb{N}^n$ için:
 
-**Denklik Bağıntısı:**
-Tüm bileşenlerden aynı doğal sayının eklenip çıkarılması sınıfı değiştirmez:
-$$(a_0, \dots, a_{n-1}) \sim (b_0, \dots, b_{n-1}) \iff \exists k \in \mathbb{N}, \forall i \in \{0, \dots, n-1\} : a_i + k = b_i \quad \text{veya} \quad b_i + k = a_i$$
-
-**Denklik Sınıfı:**
 $$[(a_0, \dots, a_{n-1})] = \{(x_0, \dots, x_{n-1}) \in \mathbb{N}^n : (a_0, \dots, a_{n-1}) \sim (x_0, \dots, x_{n-1})\} \in \mathbb{P}_n$$
 
 **Birim Kutuplar ($j \in \{0, 1, \dots, n-1\}$):**

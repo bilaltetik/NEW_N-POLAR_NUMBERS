@@ -1,0 +1,10 @@
+bu proje, sorduğum bir sorudan geldi: neden sadece 2 yön var? mesela neden 3 değil. sonra 1 boyutta 3 yön tutarlı olur mu diye taslaklar yazarken bu toplamayı buldum. baştada V1,V2 VE V3 bunlar toplama ve çıkarma işlemine karşılık geliyordu W1 W2 W3 ise yönlere, daha sonra V2 ve V3 ün V1 cinsinden yazılabileceğini farkettim, bunu çıkarma ile analoji yaparak farkettim, çıkarma da toplama cinsinden yazılabiliyor. çoğu durumda 2 kutuplu sistemle analoji yaparak ne olmasına karar verdim.  ayrıca W lerin toplama için x^3-1=0 ın kökleri olmadığına eminim o kökler 2d bir düzlem için varlar ve düzlemin her ekseni 2 yönlü. ayrıca benim çok kutuplu toplama şeklime bilal yorumu diyorum çünkü farklı toplama şekilleri neden olmasın, daha estetik veya daha sezgisel belki birleşmeye sahip. ama karmaşık sayılar bu değil onu biliyorum. çarpmada da analojiler kurdum. toplamadaki  kutuplardan biri çarpmada birim kutup olmalı bence, W2 nin çarpmaya göre tersi W3, ve çarpımları bir yapar.
+
+şuanki halinde(5,12,26) ise indisleri 0 dan başlatıyorum.
+
+şuanlık çarpma işlemi X^3-1 in kökleri ile izomorf gibi gözüküyor.
+
+
+## rasyonel sayılar açıklaması:
+rasyonel sayıların amacı, çarpmaya grup bulmaktır bence yani sayıların çarpmaya göre terslerini bulmak ve rasyonel sayılar klasik sistemde böyle tanımlanıyordu diye hatırlıyorum (a, b) \in Z * Z ve bu a/b anlamına geliyor. en çok zaman harcadığım kısım ise P3 de Z^2 mi kalmalı Z^3 mü? eğer Z^3 olacaksa çarpmanın toplama gibi iki tersi olacaktır. Z^2 tutarlı gibi ama eksik hissettiriyordu, tanıma girmeden 1/W1 = W2 çünkü çarpamaya göre tersi ile kendini çarparsan birim vermeli yani W0 demek. bunu kullanarak claude sayesinde farkettim. kutup dediğim şey yani yön, aslen toplamaya göre tersi bu yüzden fikrimi "toplamaya göre çok kutuplu sayıların bilal yorumu" olarak baştan adlandırdım ve Z^2 kalabilir çünkü yönler aslen toplamada.
+Z^3 ise ayrı bir yorum
