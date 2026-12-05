@@ -1,3 +1,5 @@
+*bu belgeyi ai ile yazdım*
+
 # n-Kutuplu Sayılar: Bilal Yorumu
 
 Neden sadece iki yön var, neden üç değil? Bu proje, tek boyutta n yönlü (kutuplu) bir sayı sisteminin tutarlı olup olmayacağını araştırır. $\pm$ işareti yerine $W_0, \dots, W_{n-1}$ kutupları kullanılır; $n=2$ için klasik tam sayılar elde edilir.
@@ -30,7 +32,7 @@ Devam eden çalışma. Çözülmemiş sorunlar saklanmıyor, `rezonans.md`'de.
 
 ## Lisans
 
-Kod: Apache 2.0 (`LICENSE`). Yazılı belgeler için ayrı lisans seçilecekse burada belirt.
+Kod: Apache 2.0 (`LICENSE`).
 
 ## Atıf
 
