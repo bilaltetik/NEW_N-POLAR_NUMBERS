@@ -1,3 +1,7 @@
+
+[![DOI](https://zenodo.org/badge/github/1483359936.svg)](https://doi.org/10.5281/zenodo.24917719)
+
+
 *This document was written by AI*
 # n-Polar Numbers: Bilal's Interpretation
 
