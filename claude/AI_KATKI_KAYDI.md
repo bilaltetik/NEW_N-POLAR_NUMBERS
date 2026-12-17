@@ -125,3 +125,7 @@ Raporlanan belge tespitleri:
 ### 002.13 İspatın `tam.md`'ye eklenmesi (commit `7d1e1dc`)
 - **İstek:** Bilal Tetik: ispatı kendi cümleleriyle `tam.md`'ye ekle.
 - **Yapılan:** "Önerme: Toplama abelyendir" bölümü, Bilal Tetik'in 002.12'deki maddeleriyle, "Çarpma İşlemi"nden önce eklendi. Yalnızca LaTeX biçimlendirmesi ve madde düzeni Claude'un; matematiksel içerik ve cümleler Bilal Tetik'in.
+
+### 002.14 Branch'lerin birleştirilmesi
+- **İstek:** Bilal Tetik: "branch'leri birleştirsene."
+- **Yapılan:** `claude/wonderful-goodall-k5ap4s`, PR #1 üzerinden `main`'e **merge commit** ile birleştirildi (`cb705e1`). Squash yapılmadı: tek tek commit'ler (kim neyi yazdı) `main` geçmişinde korunuyor. Başka açık branch yoktu.
