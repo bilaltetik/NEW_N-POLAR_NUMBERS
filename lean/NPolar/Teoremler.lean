@@ -11,7 +11,11 @@
 import NPolar.Tam
 
 namespace NPolar
-variable {n : Nat}
+
+/-- ℙₙ yalnızca n ≥ 2 için tanımlı (Bilal Tetik, 17 Aralık 2026): bütün teoremler bu varsayımı taşır. -/
+instance : NGe2 2 := ⟨Nat.le_refl 2⟩
+
+variable {n : Nat} [NGe2 n]
 
 /-- T1 — Toplama değişmeli. (Onay: [ ]) -/
 theorem add_comm' (x y : P n) : x + y = y + x := by

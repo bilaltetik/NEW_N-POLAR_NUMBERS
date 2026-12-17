@@ -14,6 +14,10 @@
 
 namespace NPolar
 
+/-- ℙₙ yalnızca n ≥ 2 için tanımlıdır (Bilal Tetik, 17 Aralık 2026). -/
+class NGe2 (n : Nat) : Prop where
+  two_le : 2 ≤ n
+
 /-- ℙₙ[ℤ] elemanı: sıfır ya da büyüklüğü pozitif tek kutuplu `k·Wᵢ`. (Kutuplar 0'dan başlar.) -/
 inductive P (n : Nat) where
   | zero : P n
