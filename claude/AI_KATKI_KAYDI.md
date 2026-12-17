@@ -116,3 +116,8 @@ Raporlanan belge tespitleri:
 ### 002.11 Yorumların kısaltılması (commit `dfa7070`)
 - **İstek:** Bilal Tetik: uzun açıklamayı sil, garip duruyor.
 - **Yapılan:** `Teoremler.lean`'de T6a ve T7'nin uzun yorumları tek satıra indirildi. Kimin neyi yazdığı bilgisi artık yalnızca bu kayıtta (002.7–002.10) duruyor; dosyada `(Onay: [ ])` kutuları kaldı. Teorem ifadeleri değişmedi.
+
+### 002.12 T1 (toplama değişmeli) için Bilal Tetik'in kâğıt ispatı — 17 Aralık 2026
+- **İspat (Bilal Tetik, sohbette yazdı, özet):** (1) x = 0 ise x+y = y = y+x. (2) y = 0 ise x+y = x = y+x. (3) x = aWᵢ, y = bWⱼ sıfırdan farklı: (3a) i = j: x+y = (a+b)Wᵢ = (b+a)Wⱼ = y+x, doğal sayı toplamasının değişmeliliğiyle. (3b) i ≠ j, a > b: (a−b)Wᵢ. (3c) i ≠ j, b ≥ a: (b−a)Wⱼ. 3b ve 3c'de sonuç sıradan değil büyüklükten belirlendiği için x+y = y+x her durumda.
+- **Claude'un katkısı:** Yalnızca kontrol etti: ispat geçerli. Notlar: `b = a` durumu 0 verir (tanımla uyumlu), ters sıra aynı sonucu verir. Lean'e çevirme için yalnızca yöntem ipucu verdi (`cases`, `Nat.add_comm`, `by_cases`, `omega`), ispatı yazmadı.
+- **İspatın sahibi:** Bilal Tetik. Lean'deki T1 hâlâ `sorry`; çevirisini Bilal Tetik yazacak.
