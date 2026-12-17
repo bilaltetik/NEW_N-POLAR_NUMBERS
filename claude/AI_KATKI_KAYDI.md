@@ -96,3 +96,9 @@ Raporlanan belge tespitleri:
 - **Teorem ve ispat:** `not_add_assoc_three` — `(2W₀ + W₁) + W₂ ≠ 2W₀ + (W₁ + W₂)` (n = 3), ispat `decide`. **İfade ve ispat Bilal Tetik'e aittir.**
 - **Claude'un katkısı:** Yalnızca derlenip derlenmediğini denedi (derlendi), teoremi `Teoremler.lean`'e ekledi ve ad çakışması (T6 `not_add_assoc`) nedeniyle adı `not_add_assoc_three` yaptı. İfadenin ya da ispatın içeriğine dokunmadı.
 - **Fikir kaynağı:** Bilal Tetik.
+
+### 002.8 `not_add_assoc_three` yerine genel `n ≥ 3` ifadesi (commit `27f5f3e`)
+- **İstek:** Bilal Tetik: "three'yi silip bunu ekle."
+- **Yapılan:** `not_add_assoc_three` (n = 3, ispatı Bilal Tetik'in `decide`'ı) kaldırıldı, yerine `not_add_assoc_ge3` (`3 ≤ n`) ifadesi eklendi, ispatı `sorry`. Kaldırılan sürüm git geçmişinde duruyor (commit `db15d16`), kayıt 002.7 geçerliliğini koruyor.
+- **Fikir kaynağı:** Bilal Tetik: n = 3 örneği ve onu `n ≥ 3`'e genelleme isteği. **İfadenin genel `n` yazımı (`Fin n` indisleri, `omega`): Claude.** Onay bekliyor: ifadenin `(Onay: [ ])` kutusu.
+- **İspat:** Henüz yok, Bilal Tetik yazacak. Claude, ifadenin doğru olduğunu görmek için dosya dışında (scratchpad'de) bir deneme ispatı yaptı. O ispat repoya girmedi ve paylaşılmadı, yalnızca "ifade ispatlanabilir" bilgisi verildi.
