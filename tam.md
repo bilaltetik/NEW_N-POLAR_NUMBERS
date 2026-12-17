@@ -43,6 +43,14 @@ a \subset b &\Rightarrow aW_i + bW_j = |b \setminus a|W_j \\
 a = b &\Rightarrow aW_i + bW_j = 0
 \end{aligned}$$
 
+**Çok Terimli Diziler ve Denklik (soldan katlama):**
+
+$\mathbb{N}^n$'deki bir dizi, bileşenleri kutup indisi sırasıyla **soldan katlanarak** bir değere bağlanır. Toplama birleşmeli olmadığı için bu sıra tanımın parçasıdır:
+
+$$(a_0, a_1, \dots, a_{n-1}) \sim \Bigl(\bigl((a_0W_0 + a_1W_1) + a_2W_2\bigr) + \dots + a_{n-1}W_{n-1}\Bigr)$$
+
+Örneğin $n=3$ için $(a, b, c) \sim \bigl((aW_0 + bW_1) + cW_2\bigr)$. İki dizi, katlama değerleri eşitse denktir. Toplama değişmelidir (abelyen) ama birleşmeli değildir.
+
 *Not: $n \ge 3$ için (örneğin $\mathbb{P}_3$'te) ikili sadeleştirme kuralıyla tanımlanan toplamada **birleşme özelliği yoktur**, çarpmada **birleşme özelliği vardır**.*
 
 **Çarpma İşlemi:**
