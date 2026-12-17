@@ -1,0 +1,40 @@
+/-
+  ℙₙ[ℤ] teorem ifadeleri.
+
+  İFADELER : Claude (AI) yazdı — Bilal Tetik onaylayacak (onay satırları aşağıda).
+  İSPATLAR : Bilal Tetik yazacak. `sorry` = henüz ispatlanmadı.
+  Oturum   : https://claude.ai/code/session_011VtUCzE4wkTkZunru1YBAQ
+
+  Kanıt: ifadelerin n = 2,3,4,5 ve büyüklük ≤ 5 için doğru/yanlış olduğu
+  brute-force ile denendi (bkz. `claude/AI_KATKI_KAYDI.md`, Kayıt 002). Bu ispat DEĞİLDİR.
+-/
+import NPolar.Tam
+
+namespace NPolar
+variable {n : Nat}
+
+/-- T1 — Toplama değişmeli. (Onay: [ ]) -/
+theorem add_comm' (x y : P n) : x + y = y + x := by
+  sorry
+
+/-- T2 — Çarpma birleşmeli. (Onay: [ ]) -/
+theorem mul_assoc' (x y z : P n) : x * y * z = x * (y * z) := by
+  sorry
+
+/-- T3 — Çarpma değişmeli. (Onay: [ ]) -/
+theorem mul_comm' (x y : P n) : x * y = y * x := by
+  sorry
+
+/-- T4 — Dağılma: `x·(y+z) = x·y + x·z`. (Onay: [ ]) -/
+theorem mul_add' (x y z : P n) : x * (y + z) = x * y + x * z := by
+  sorry
+
+/-- T5 — n = 2'de (klasik ℤ) toplama birleşmeli. (Onay: [ ]) -/
+theorem add_assoc_two (x y z : P 2) : x + y + z = x + (y + z) := by
+  sorry
+
+/-- T6 — n ≥ 3'te toplama birleşmeli DEĞİL. (Onay: [ ]) -/
+theorem not_add_assoc (h : 3 ≤ n) : ¬ ∀ x y z : P n, x + y + z = x + (y + z) := by
+  sorry
+
+end NPolar
