@@ -25,7 +25,7 @@ $$[(a, b)] \cdot [(c, d)] = [(ac + bd, ad + bc)]$$
 
 *Toplamada çok kutuplu sayıların Bilal yorumu*
 
-$\mathbb{P}_n$, $\mathbb{N}^n$ üzerinde tanımlanan denklik sınıflarının kümesidir. Her $(a_0, a_1, \dots, a_{n-1}), (b_0, b_1, \dots, b_{n-1}) \in \mathbb{N}^n$ için:
+$n \ge 2$ için $\mathbb{P}_n$, $\mathbb{N}^n$ üzerinde tanımlanan denklik sınıflarının kümesidir. Her $(a_0, a_1, \dots, a_{n-1}), (b_0, b_1, \dots, b_{n-1}) \in \mathbb{N}^n$ için:
 
 $$[(a_0, \dots, a_{n-1})] = \{(x_0, \dots, x_{n-1}) \in \mathbb{N}^n : (a_0, \dots, a_{n-1}) \sim (x_0, \dots, x_{n-1})\} \in \mathbb{P}_n$$
 
