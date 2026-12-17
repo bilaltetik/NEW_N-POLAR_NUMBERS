@@ -91,3 +91,8 @@ Raporlanan belge tespitleri:
 - **Yapılan:** `tam.md`'de ℙₙ tanımına "n ≥ 2 için" eklendi (commit `c72aa5d`). Lean'de `NGe2` sınıfı tanımlandı ve altı teoremin hepsi `[NGe2 n]` varsayımını taşıyor, n = 2 için örnek verildi (commit `1bdc85c`). Derleme geçti.
 - **Fikir kaynağı:** Bilal Tetik. Claude yalnızca yazıya ve koda döktü.
 - **Not:** Kodda (`src/polar.cpp`) `N < 2` kontrolü zaten vardı, Lean ve belge artık onunla tutarlı.
+
+### 002.7 Bilal Tetik'in ilk Lean teoremi ve ispatı (commit `b46a697`)
+- **Teorem ve ispat:** `not_add_assoc_three` — `(2W₀ + W₁) + W₂ ≠ 2W₀ + (W₁ + W₂)` (n = 3), ispat `decide`. **İfade ve ispat Bilal Tetik'e aittir.**
+- **Claude'un katkısı:** Yalnızca derlenip derlenmediğini denedi (derlendi), teoremi `Teoremler.lean`'e ekledi ve ad çakışması (T6 `not_add_assoc`) nedeniyle adı `not_add_assoc_three` yaptı. İfadenin ya da ispatın içeriğine dokunmadı.
+- **Fikir kaynağı:** Bilal Tetik.
