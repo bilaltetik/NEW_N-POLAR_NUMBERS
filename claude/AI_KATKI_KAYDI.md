@@ -39,8 +39,49 @@ Raporlanan belge tespitleri:
 - **İstek:** Levent Alpöge ve Riemann hipotezi hakkında bilgi.
 - **Yapılan:** Web araması yapıldı, sonuçlar kaynaklarıyla sohbette özetlendi. Repoya bir şey eklenmedi.
 
-### 001.4 İş bölümü ve kurallar
+### 001.4 İş bölümü ve kurallar (commit `ff3f5ee`)
 - **İstek:** AI ile Bilal Tetik'in işlerini ayırmak ve AI katkılarını delil olarak raporlamak. Tanım ve ispatları Lean'de de saklamak.
 - **Yapılan:** İş bölümü, kayıt biçimi ve Lean katman ayrımı önerildi (Claude). Bilal Tetik onayladı. `claude/KURALLAR.md` ve bu dosya oluşturuldu.
 - **Fikir kaynağı:** Ayrım ihtiyacı ve Lean'de saklama fikri: Bilal Tetik. Kural ayrıntıları ve dosya düzeni: Claude.
 - **Karar:** Kabul.
+
+---
+
+## Kayıt 002 — 17 Aralık 2026
+
+**Oturum:** https://claude.ai/code/session_011VtUCzE4wkTkZunru1YBAQ
+
+### 002.1 Üç açık sorunun açıklanması
+- **İstek:** Bilal Tetik'in "Sorular neydi açar mısın" demesi.
+- **Yapılan:** `~` bağıntısı, çok terimli toplama ve ℙₙ[ℚ] geçişliliği soruları açıklandı (sohbet). Dosya değişmedi.
+- **Fikir kaynağı:** Sorunların tespiti Claude (Kayıt 001.2). Karar Bilal Tetik'te bırakıldı.
+
+### 002.2 Tanım kararı
+- **Bilal Tetik'in kararı (kendi önerisi):** Çok terimli diziler iç içe ikili toplamayla yazılır: `(a,b,c) ~ ((aW + bW) + cW)`, yani **soldan katlama**. Toplama birleşmeli değil ama değişmeli (abelyen). Çarpmada dağılmanın çelişki doğurup doğurmadığına bakılmalı.
+- **Fikir kaynağı:** Bilal Tetik. Claude bu tanımı önermedi.
+
+### 002.3 Brute-force doğrulama (Claude)
+- **Yapılan:** n = 2,3,4,5 ve büyüklük 1–5 için kod yazıp çalıştırıldı (betik: oturum scratchpad'inde, repoda değil). Sonuçlar:
+  - Toplama değişmeli; n ≥ 3'te birleşmeli değil (n=3'te 630 ihlal); örnek `(W₀+W₁)+W₂ = W₂`, `W₀+(W₁+W₂) = W₀`.
+  - Çarpma birleşmeli, değişmeli, sadeleştirilebilir.
+  - **Dağılma `x(y+z) = xy+xz` her testte geçerli, çelişki yok.**
+  - Toplamada sadeleştirme yok (`W₀+W₁ = W₀+W₂ = 0`, `W₁ ≠ W₂`).
+  - Kutup sırası değer değiştirir (n=3'te 64 diziden 23'ü), bu yüzden katlama sırası tanımın parçası.
+  - ℙ₃[ℚ] toplaması 43 740 durumda iyi tanımlı; geçişlilik yalnızca çarpmaya dayandığı için geçerli görünüyor.
+- **Sınır:** Bunlar ispat değildir, küçük aralıkta denemedir.
+- **Fikir kaynağı:** Testlerin kurgusu ve yorumu Claude. Test edilen tanım Bilal Tetik'in.
+
+### 002.4 `tam.md` düzenlemesi (commit `3488d30`)
+- **Yapılan:** "Çok Terimli Diziler ve Denklik (soldan katlama)" bölümü eklendi. Metin Bilal Tetik'in kararının yazıya dökümüdür. İndisler 0'dan başlatıldı (Bilal Tetik'in `W₁,W₂,W₃` yazımı proje kuralına göre `W₀,W₁,W₂` yapıldı).
+- **Karar:** Bilal Tetik onayladı ("tamam tam.md bu konuda düzenle").
+
+### 002.5 Lean iskeleti (commit `130d149`)
+- **İstek:** "Lean teoremini yaz ama ispatı ben yapmak istiyorum."
+- **Yapılan:** `lean/` altında `NPolar/Tam.lean` (tanımlar), `NPolar/Teoremler.lean` (6 teorem ifadesi), `lakefile.toml`, `lean-toolchain` (Lean v4.37.0). Derleme geçti. Tanımlar ayrıca `#eval` ile Python testiyle karşılaştırıldı.
+- **İspatlar:** Hepsi `sorry`. İspatları **Bilal Tetik yazacak**; Claude yazmayacak.
+- **Teoremler:** T1 toplama değişmeli, T2 çarpma birleşmeli, T3 çarpma değişmeli, T4 dağılma, T5 n=2'de toplama birleşmeli, T6 n≥3'te toplama birleşmeli değil.
+- **Onay bekleyen noktalar (Bilal Tetik):**
+  1. Aynı kutuplu toplam `aWᵢ + bWᵢ = (a+b)Wᵢ` — `tam.md`'de yazılı değil, Claude varsayımı.
+  2. Eleman gösterimi: sıfır ya da (büyüklük > 0, kutup) — Claude'un çeviri tercihi.
+  3. Altı teorem ifadesinin doğruluğu (`(Onay: [ ])` kutuları).
+- **Fikir kaynağı:** Lean'de saklama: Bilal Tetik. Dosya yapısı, kodlama ve teorem listesi: Claude. Teoremlerin ispatı: Bilal Tetik.
