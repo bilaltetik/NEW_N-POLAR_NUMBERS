@@ -1,0 +1,5 @@
+name = "NPolar"
+defaultTargets = ["NPolar"]
+
+[[lean_lib]]
+name = "NPolar"
