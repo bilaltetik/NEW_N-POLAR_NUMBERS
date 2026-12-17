@@ -53,4 +53,12 @@ theorem not_add_assoc_ge3 (n : Nat) (h : 3 ≤ n) :
 theorem not_add_assoc (h : 3 ≤ n) : ¬ ∀ x y z : P n, x + y + z = x + (y + z) := by
   sorry
 
+/-- T7 — n ≥ 2 için toplama birleşmelidir ⟺ n = 2.
+    FİKİR: Bilal Tetik (n = 2 klasik ℤ'dir, n ≥ 3'te birleşme yok; n = 0, 1 dışarıda; 17 Aralık 2026).
+    İFADE: Claude yazdı — Bilal Tetik onaylayacak. (Onay: [ ])
+    İSPAT: Bilal Tetik yazacak (yönler `add_assoc_two` ve `not_add_assoc_ge3`'ten çıkar). -/
+theorem add_assoc_iff (n : Nat) [NGe2 n] :
+    (∀ x y z : P n, x + y + z = x + (y + z)) ↔ n = 2 := by
+  sorry
+
 end NPolar
