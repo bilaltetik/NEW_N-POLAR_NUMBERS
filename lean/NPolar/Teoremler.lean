@@ -37,6 +37,16 @@ theorem mul_add' (x y z : P n) : x * (y + z) = x * y + x * z := by
 theorem add_assoc_two (x y z : P 2) : x + y + z = x + (y + z) := by
   sorry
 
+/-- T6a — n = 3'te somut birleşmeme örneği: `(2W₀ + W₁) + W₂ = 0 ≠ 2W₀ = 2W₀ + (W₁ + W₂)`.
+    İFADE ve İSPAT: Bilal Tetik (17 Aralık 2026).
+    (Claude yalnızca dosyaya ekledi; `T6` ile ad çakışmasın diye adı `not_add_assoc_three` yapıldı.) -/
+theorem not_add_assoc_three :
+    let x : P 3 := P.mk' 2 0
+    let y : P 3 := P.mk' 1 1
+    let z : P 3 := P.mk' 1 2
+    P.add (P.add x y) z ≠ P.add x (P.add y z) := by
+  decide
+
 /-- T6 — n ≥ 3'te toplama birleşmeli DEĞİL. (Onay: [ ]) -/
 theorem not_add_assoc (h : 3 ≤ n) : ¬ ∀ x y z : P n, x + y + z = x + (y + z) := by
   sorry
