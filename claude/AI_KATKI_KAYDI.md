@@ -112,3 +112,7 @@ Raporlanan belge tespitleri:
 - **Bilal Tetik'in düzeltmesi:** T7'nin yorumundaki "n ≥ 2 için toplama birleşmelidir ⟺ n = 2" ifadesi, n ≥ 2'nin hepsinde birleşme varmış gibi okunabiliyordu; doğrusu "n = 2 için birleşmeli, n ≥ 3 için değil".
 - **Yapılan:** Yalnızca yorum düzeltildi. Teorem ifadesi (`↔ n = 2`) doğruydu, değişmedi. 002.9'daki eski cümle geçmiş kayıt olarak bırakıldı, doğrusu burada ve dosyada.
 - **Kaynak:** Hata tespiti Bilal Tetik, düzeltmeyi yazan Claude.
+
+### 002.11 Yorumların kısaltılması (commit `dfa7070`)
+- **İstek:** Bilal Tetik: uzun açıklamayı sil, garip duruyor.
+- **Yapılan:** `Teoremler.lean`'de T6a ve T7'nin uzun yorumları tek satıra indirildi. Kimin neyi yazdığı bilgisi artık yalnızca bu kayıtta (002.7–002.10) duruyor; dosyada `(Onay: [ ])` kutuları kaldı. Teorem ifadeleri değişmedi.
