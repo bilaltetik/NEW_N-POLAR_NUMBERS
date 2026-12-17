@@ -85,3 +85,9 @@ Raporlanan belge tespitleri:
   2. Eleman gösterimi: sıfır ya da (büyüklük > 0, kutup) — Claude'un çeviri tercihi.
   3. Altı teorem ifadesinin doğruluğu (`(Onay: [ ])` kutuları).
 - **Fikir kaynağı:** Lean'de saklama: Bilal Tetik. Dosya yapısı, kodlama ve teorem listesi: Claude. Teoremlerin ispatı: Bilal Tetik.
+
+### 002.6 n ≥ 2 koşulu
+- **Bilal Tetik'in kararı:** "ℙₙ için n ≥ 2."
+- **Yapılan:** `tam.md`'de ℙₙ tanımına "n ≥ 2 için" eklendi (commit `c72aa5d`). Lean'de `NGe2` sınıfı tanımlandı ve altı teoremin hepsi `[NGe2 n]` varsayımını taşıyor, n = 2 için örnek verildi (commit `1bdc85c`). Derleme geçti.
+- **Fikir kaynağı:** Bilal Tetik. Claude yalnızca yazıya ve koda döktü.
+- **Not:** Kodda (`src/polar.cpp`) `N < 2` kontrolü zaten vardı, Lean ve belge artık onunla tutarlı.
