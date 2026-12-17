@@ -102,3 +102,8 @@ Raporlanan belge tespitleri:
 - **Yapılan:** `not_add_assoc_three` (n = 3, ispatı Bilal Tetik'in `decide`'ı) kaldırıldı, yerine `not_add_assoc_ge3` (`3 ≤ n`) ifadesi eklendi, ispatı `sorry`. Kaldırılan sürüm git geçmişinde duruyor (commit `db15d16`), kayıt 002.7 geçerliliğini koruyor.
 - **Fikir kaynağı:** Bilal Tetik: n = 3 örneği ve onu `n ≥ 3`'e genelleme isteği. **İfadenin genel `n` yazımı (`Fin n` indisleri, `omega`): Claude.** Onay bekliyor: ifadenin `(Onay: [ ])` kutusu.
 - **İspat:** Henüz yok, Bilal Tetik yazacak. Claude, ifadenin doğru olduğunu görmek için dosya dışında (scratchpad'de) bir deneme ispatı yaptı. O ispat repoya girmedi ve paylaşılmadı, yalnızca "ifade ispatlanabilir" bilgisi verildi.
+
+### 002.9 T7 `add_assoc_iff` (commit `ba0f277`)
+- **Fikir:** Bilal Tetik: n = 2 klasik ℤ olduğundan birleşmeli, n = 0 yok, n = 1 yok ya da ℕ, n ≥ 3'te birleşme yok; dolayısıyla tüm n için durum açık.
+- **Claude'un katkısı:** Bu gözlemi tek teorem olarak yazdı: `n ≥ 2` için toplama birleşmeli ⟺ `n = 2`. İfade onay bekliyor (`(Onay: [ ])`). **İspat Bilal Tetik'in**, `sorry`.
+- **Uyarı (sohbette de belirtildi):** "ℙ₂ klasik ℤ'dir" iddiasının kendisi ispatlanmamıştır; T5 doğrudan ispatlanarak bu iddiaya ihtiyaç kalmaz.
