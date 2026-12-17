@@ -53,6 +53,20 @@ $$(a_0, a_1, \dots, a_{n-1}) \sim \Bigl(\bigl((a_0W_0 + a_1W_1) + a_2W_2\bigr) +
 
 *Not: $n \ge 3$ için (örneğin $\mathbb{P}_3$'te) ikili sadeleştirme kuralıyla tanımlanan toplamada **birleşme özelliği yoktur**, çarpmada **birleşme özelliği vardır**.*
 
+**Önerme: Toplama abelyendir ($x + y = y + x$).**
+
+*İspat.*
+1. $x = 0$ ise $x + y = y$ ve $y + x = y$ dir.
+2. $y = 0$ ise $x + y = x$ ve $y + x = x$ dir.
+3. $x$ ve $y$ $0$'dan farklı ise $x = aW_i$ ve $y = bW_j$ olsun.
+   - 3a. $i = j$ için $x + y = (a + b)W_i = (b + a)W_j = y + x$ (doğal sayı toplaması).
+   - 3b. $i \neq j$ ve $a > b$ için $x + y = (a - b)W_i$ (doğal sayı farkı).
+   - 3c. $i \neq j$ ve $b \ge a$ için $x + y = (b - a)W_j$ (doğal sayı farkı).
+
+   3b ve 3c'de işlem sıradan bağımsız, büyüklüğe göre yapılmıştır.
+
+O zaman her durumda $x + y = y + x$. $\blacksquare$
+
 **Çarpma İşlemi:**
 $$aW_i \cdot bW_j = (a \cdot b) W_{(i + j) \bmod n}$$
 
