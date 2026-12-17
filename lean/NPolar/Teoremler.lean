@@ -37,11 +37,7 @@ theorem mul_add' (x y z : P n) : x * (y + z) = x * y + x * z := by
 theorem add_assoc_two (x y z : P 2) : x + y + z = x + (y + z) := by
   sorry
 
-/-- T6a — n ≥ 3'te somut birleşmeme örneği: `(2W₀ + W₁) + W₂ ≠ 2W₀ + (W₁ + W₂)`
-    (soldan sonuç 0, sağdan sonuç 2W₀).
-    FİKİR: Bilal Tetik (n = 3 örneği, 17 Aralık 2026; önceki sürüm commit `db15d16`).
-    İFADE (genel n): Claude yazdı — Bilal Tetik onaylayacak. (Onay: [ ])
-    İSPAT: Bilal Tetik yazacak. -/
+/-- T6a — n ≥ 3'te somut birleşmeme örneği. (Onay: [ ]) -/
 theorem not_add_assoc_ge3 (n : Nat) (h : 3 ≤ n) :
     let x : P n := P.mk' 2 ⟨0, by omega⟩
     let y : P n := P.mk' 1 ⟨1, by omega⟩
@@ -53,11 +49,7 @@ theorem not_add_assoc_ge3 (n : Nat) (h : 3 ≤ n) :
 theorem not_add_assoc (h : 3 ≤ n) : ¬ ∀ x y z : P n, x + y + z = x + (y + z) := by
   sorry
 
-/-- T7 — Toplama yalnızca n = 2'de birleşmelidir: n = 2 için birleşmeli, n ≥ 3 için değil
-    (ℙₙ zaten n ≥ 2 için tanımlı).
-    FİKİR: Bilal Tetik (n = 2 klasik ℤ'dir, n ≥ 3'te birleşme yok; n = 0, 1 dışarıda; 17 Aralık 2026).
-    İFADE: Claude yazdı — Bilal Tetik onaylayacak. (Onay: [ ])
-    İSPAT: Bilal Tetik yazacak (yönler `add_assoc_two` ve `not_add_assoc_ge3`'ten çıkar). -/
+/-- T7 — Toplama birleşmeli ⟺ n = 2. (Onay: [ ]) -/
 theorem add_assoc_iff (n : Nat) [NGe2 n] :
     (∀ x y z : P n, x + y + z = x + (y + z)) ↔ n = 2 := by
   sorry
