@@ -121,3 +121,7 @@ Raporlanan belge tespitleri:
 - **İspat (Bilal Tetik, sohbette yazdı, özet):** (1) x = 0 ise x+y = y = y+x. (2) y = 0 ise x+y = x = y+x. (3) x = aWᵢ, y = bWⱼ sıfırdan farklı: (3a) i = j: x+y = (a+b)Wᵢ = (b+a)Wⱼ = y+x, doğal sayı toplamasının değişmeliliğiyle. (3b) i ≠ j, a > b: (a−b)Wᵢ. (3c) i ≠ j, b ≥ a: (b−a)Wⱼ. 3b ve 3c'de sonuç sıradan değil büyüklükten belirlendiği için x+y = y+x her durumda.
 - **Claude'un katkısı:** Yalnızca kontrol etti: ispat geçerli. Notlar: `b = a` durumu 0 verir (tanımla uyumlu), ters sıra aynı sonucu verir. Lean'e çevirme için yalnızca yöntem ipucu verdi (`cases`, `Nat.add_comm`, `by_cases`, `omega`), ispatı yazmadı.
 - **İspatın sahibi:** Bilal Tetik. Lean'deki T1 hâlâ `sorry`; çevirisini Bilal Tetik yazacak.
+
+### 002.13 İspatın `tam.md`'ye eklenmesi (commit `7d1e1dc`)
+- **İstek:** Bilal Tetik: ispatı kendi cümleleriyle `tam.md`'ye ekle.
+- **Yapılan:** "Önerme: Toplama abelyendir" bölümü, Bilal Tetik'in 002.12'deki maddeleriyle, "Çarpma İşlemi"nden önce eklendi. Yalnızca LaTeX biçimlendirmesi ve madde düzeni Claude'un; matematiksel içerik ve cümleler Bilal Tetik'in.
