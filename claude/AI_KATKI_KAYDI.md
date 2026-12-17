@@ -107,3 +107,8 @@ Raporlanan belge tespitleri:
 - **Fikir:** Bilal Tetik: n = 2 klasik ℤ olduğundan birleşmeli, n = 0 yok, n = 1 yok ya da ℕ, n ≥ 3'te birleşme yok; dolayısıyla tüm n için durum açık.
 - **Claude'un katkısı:** Bu gözlemi tek teorem olarak yazdı: `n ≥ 2` için toplama birleşmeli ⟺ `n = 2`. İfade onay bekliyor (`(Onay: [ ])`). **İspat Bilal Tetik'in**, `sorry`.
 - **Uyarı (sohbette de belirtildi):** "ℙ₂ klasik ℤ'dir" iddiasının kendisi ispatlanmamıştır; T5 doğrudan ispatlanarak bu iddiaya ihtiyaç kalmaz.
+
+### 002.10 T7 yorum düzeltmesi (commit `364cb4c`)
+- **Bilal Tetik'in düzeltmesi:** T7'nin yorumundaki "n ≥ 2 için toplama birleşmelidir ⟺ n = 2" ifadesi, n ≥ 2'nin hepsinde birleşme varmış gibi okunabiliyordu; doğrusu "n = 2 için birleşmeli, n ≥ 3 için değil".
+- **Yapılan:** Yalnızca yorum düzeltildi. Teorem ifadesi (`↔ n = 2`) doğruydu, değişmedi. 002.9'daki eski cümle geçmiş kayıt olarak bırakıldı, doğrusu burada ve dosyada.
+- **Kaynak:** Hata tespiti Bilal Tetik, düzeltmeyi yazan Claude.
