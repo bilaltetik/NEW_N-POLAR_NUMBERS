@@ -129,3 +129,17 @@ Raporlanan belge tespitleri:
 ### 002.14 Branch'lerin birleştirilmesi
 - **İstek:** Bilal Tetik: "branch'leri birleştirsene."
 - **Yapılan:** `claude/wonderful-goodall-k5ap4s`, PR #1 üzerinden `main`'e **merge commit** ile birleştirildi (`cb705e1`). Squash yapılmadı: tek tek commit'ler (kim neyi yazdı) `main` geçmişinde korunuyor. Başka açık branch yoktu.
+
+---
+
+## Kayıt 003 — 20 Aralık 2026
+
+**Oturum:** https://claude.ai/code/session_011VtUCzE4wkTkZunru1YBAQ
+
+### 003.1 Tanım ve teoremlerin baştan yapılması (Bilal Tetik'in kararı)
+- **Karar (Bilal Tetik):** Tanım ve teoremler baştan, yeni bir yapıyla yazılacak. Bilal Tetik üç dosya paylaştı: `tool.lean` (`EAMO`: "en fazla bir tane" özelliği), `P.lean` (`P n := Fin n → Nat`, yani her kutbun büyüklüğünü tutan vektör; `P.mk`, `P.mk'`; `P.toSub`: kutupları soldan sağa ikili sadeleştirmeyle indirgeyen özyinelemeli fonksiyon; `oneSpare` ve `idempotent` teorem ifadeleri; `P.eq p q := toSub p = toSub q`), `Psimp.lean` (`Psimp n := Fin n × Nat`, tek kutuplu sade gösterim).
+- **Bu tasarımın tamamı Bilal Tetik'e aittir.** Claude bu dosyaların hiçbirini yazmadı, önermedi. Dosyalar henüz repoya eklenmedi.
+- **Claude'un yaptığı (yalnızca kontrol):**
+  - Üç dosya ayrı bir deneme projesinde derlendi (repoya girmedi). `tool.lean` ve `Psimp.lean` hatasız. `P.lean`'de tek hata `idempotent` teoreminin ispatının boş olması (`by` sonrası taktik yok). `toSub` tanımı sonlanma kanıtıyla birlikte derleniyor.
+  - `toSub` örneklerle kontrol edildi, 002.2'deki soldan katlamayla uyuşuyor: `[1,1,1] → [0,0,1]`, `[2,1,1] → [0,0,0]`, `[1,2,1] → [0,0,0]`, `[3,2,5] → [0,0,4]` (n = 3).
+- **Eski Lean iskeleti** (`lean/NPolar/`, commit `130d149` ve sonrası) şimdilik repoda duruyor. Kaldırılıp kaldırılmayacağı Bilal Tetik'in kararı.
